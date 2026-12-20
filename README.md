@@ -402,25 +402,6 @@ Requirements elicitation through survey design and analysis · UML modelling (us
 
 ---
 
-## 👥 Team
-
-**Graduation Project (2)** — Bachelor of Science (Computer Science)
-College of Computer Science and Engineering, Taibah University
-1st Semester, Academic Year 1448 (2026)
-
-| Name | ID |
-|---|---|
-| Abdulrahman Badr Alhomayeed | 4300620 |
-| **Hamza Mohammed Alkthery** | **4300562** |
-| Abdulaziz Ziad Aljarrah | 4302785 |
-| Omar Mohammed Alarabi | 4303149 |
-| Suhail Mohammed Albarqawi | 4303337 |
-| Hussam Abdulrahman Alrashidi | 4203495 |
-
-**Supervised by:** Dr. Mahmoud Abdulwahab Bokhari
-
----
-
 ## 👤 Author
 
 **Hamza Al-Akhter**
